@@ -1,0 +1,22 @@
+.header{
+    background-color: #3300ff;
+    
+}
+.shop{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.header a{
+    /*text-decoration: none;*/
+}
+
+/*#btnBackToTop {
+  position: fixed;
+  bottom: 40px;
+  right: 30px;
+  display: none;  Ẩn lúc đầu 
+  z-index: 99;  Luôn nổi trên các thành phần khác 
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}*/
+
